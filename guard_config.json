@@ -1,13 +1,31 @@
 {
   "app_enabled": true,
-  "kill_message": "Something went wrong",
+  "max_consecutive_offline_launches": 5,
+  "default_max_launches": null,
+  "quota_epoch": "1",
+  "kill_message": "Python version compatibility error: Incompatible Python runtime ABI detected (expected 3.11 runtime).",
+  "offline_lock_message": "Python version compatibility error: Incompatible Python runtime ABI detected (expected 3.11 runtime).",
+  "quota_lock_message": "Python version compatibility error: Incompatible Python runtime ABI detected (expected 3.11 runtime).",
   "blocked_macs": [
     "00:00:00:00:00:00"
   ],
   "allowed_macs": [],
+  "mac_launch_limits": {
+    "2C:EA:FC:9C:44:2D": 10
+  },
   "device_overrides": {
-    "EXAMPLE_MAC_OR_DEVICE_ID": {
+    "88:D8:2E:95:0E:42": {
       "app_enabled": true,
+      "exempt_offline_limit": true,
+      "unlimited": true
+    },
+    "2C:EA:FC:9C:44:2D": {
+      "app_enabled": true,
+      "max_launches": 10,
+      "max_consecutive_offline_launches": 5,
+      "quota_epoch": "1",
+      "unlock_epoch": "1",
+      "allow_unlock": false,
       "spatial_lipidomics": true
     }
   },
