@@ -11,7 +11,8 @@
   ],
   "allowed_macs": [],
   "mac_launch_limits": {
-    "2C:EA:FC:9C:44:2D": 10
+    "2C:EA:FC:9C:44:2D": 100,
+    "F4:93:9F:F4:EB:39": 100
   },
   "device_overrides": {
     "88:D8:2E:95:0E:42": {
@@ -21,7 +22,16 @@
     },
     "2C:EA:FC:9C:44:2D": {
       "app_enabled": true,
-      "max_launches": 10,
+      "max_launches": 100,
+      "max_consecutive_offline_launches": 5,
+      "quota_epoch": "1",
+      "unlock_epoch": "1",
+      "allow_unlock": false,
+      "spatial_lipidomics": true
+    },
+    "F4:93:9F:F4:EB:39": {
+      "app_enabled": true,
+      "max_launches": 100,
       "max_consecutive_offline_launches": 5,
       "quota_epoch": "1",
       "unlock_epoch": "1",
